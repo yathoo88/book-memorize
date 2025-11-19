@@ -1,0 +1,40 @@
+/* GlassCard Component Styles */
+
+.card {
+  padding: 20px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px) saturate(150%);
+  border: 2px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 1.5rem;
+  overflow: hidden;
+  transition: all var(--transition-normal);
+}
+
+.cardHover {
+  composes: card;
+}
+
+.cardHover:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.05)
+  );
+  border-color: var(--glass-border-hover);
+  box-shadow: var(--glass-shadow-lg);
+  transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card {
+    border-radius: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    border-radius: 1rem;
+  }
+}

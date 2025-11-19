@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: book-service-db
+    environment:
+      POSTGRES_USER: bookuser
+      POSTGRES_PASSWORD: testpass123
+      POSTGRES_DB: bookdb
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8"
+    ports:
+      - "5432:5432"
+    volumes:
+      # 데이터 영속성: Docker 볼륨 사용
+      - postgres_data:/var/lib/postgresql/data
+      # 초기화 SQL 스크립트 (선택사항)
+      # - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bookuser"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - book-network
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  book-network:
+    driver: bridge

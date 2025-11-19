@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --import-alias --no-git --src-dir)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(PGPASSWORD=testpass123 psql:*)",
+      "Bash(docker exec:*)",
+      "Bash(openssl rand:*)",
+      "Bash(npx prisma db push:*)",
+      "Bash(cat:*)",
+      "Bash(/Users/heeseon/CascadeProjects/windsurf-project/.env)",
+      "Bash(npm run prisma:push:*)",
+      "Bash(docker-compose ps:*)",
+      "Bash(npm run build:*)",
+      "Bash(npm ls:*)",
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(tree:*)",
+      "Bash(mkdir:*)",
+      "Bash(gh auth status:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

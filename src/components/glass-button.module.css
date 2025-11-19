@@ -1,0 +1,85 @@
+/* GlassButton Component Styles */
+
+.button {
+  padding: 1rem 2rem;
+  border-radius: 0.75rem;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  color: var(--color-white);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.button:hover {
+  box-shadow: var(--glass-shadow-lg);
+  transform: translateY(-2px);
+  border-color: var(--glass-border-hover);
+}
+
+.button:active {
+  transform: translateY(0);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Primary Variant */
+.buttonPrimary {
+  background: linear-gradient(
+    to right,
+    var(--color-purple),
+    var(--color-blue),
+    var(--color-cyan)
+  );
+  border-color: var(--glass-border);
+  color: var(--color-white);
+}
+
+.buttonPrimary:hover:not(:disabled) {
+  background: linear-gradient(
+    to right,
+    rgba(168, 85, 247, 0.35),
+    rgba(59, 130, 246, 0.35),
+    rgba(6, 182, 212, 0.35)
+  );
+  box-shadow: 0 8px 32px rgba(139, 92, 246, 0.3);
+}
+
+/* Secondary Variant */
+.buttonSecondary {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--glass-border);
+  color: var(--color-white);
+}
+
+.buttonSecondary:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: var(--glass-border-hover);
+  box-shadow: var(--glass-shadow-lg);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .button {
+    padding: 0.875rem 1.5rem;
+    font-size: var(--font-size-sm);
+    border-radius: 0.625rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .button {
+    width: 100%;
+    padding: 0.75rem 1rem;
+  }
+}

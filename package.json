@@ -1,0 +1,39 @@
+{
+  "name": "windsurf-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "prisma:studio": "prisma studio",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push",
+    "prisma:reset": "prisma migrate reset"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@auth/core": "^0.34.3",
+    "@auth/nextjs": "^0.0.0-380f8d56",
+    "@prisma/client": "^6.19.0",
+    "bcryptjs": "^3.0.3",
+    "next": "^16.0.3",
+    "next-auth": "^4.24.13",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.5",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.0.3",
+    "prisma": "^6.19.0",
+    "typescript": "^5.9.3"
+  }
+}

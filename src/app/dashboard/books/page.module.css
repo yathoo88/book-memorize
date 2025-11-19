@@ -1,0 +1,224 @@
+/* Books List Page Styles */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: var(--font-size-5xl);
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: var(--font-size-lg);
+  color: #666666;
+}
+
+/* Books Grid */
+.booksGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+/* Empty State */
+.emptyState {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px) saturate(150%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 1.5rem;
+  padding: 4rem 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.emptyEmoji {
+  font-size: var(--font-size-5xl);
+}
+
+.emptyText {
+  font-size: var(--font-size-lg);
+  color: #666666;
+  margin-bottom: 1rem;
+}
+
+.emptyButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  border: 1px solid #d0d0d0;
+  background: rgba(255, 255, 255, 0.85);
+  color: #333333;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all var(--transition-normal);
+}
+
+.emptyButton:hover {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: #b0b0b0;
+  box-shadow: var(--glass-shadow);
+  transform: translateY(-1px);
+}
+
+/* Stats Card */
+.statsCard {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px) saturate(150%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.statsTitle {
+  font-size: var(--font-size-3xl);
+  font-weight: bold;
+  color: #333333;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.statItem {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #d0d0d0;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transition: all var(--transition-normal);
+}
+
+.statItem:hover {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: #b0b0b0;
+}
+
+.statLabel {
+  font-size: var(--font-size-sm);
+  color: #888888;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+
+.statValue {
+  font-size: var(--font-size-4xl);
+  font-weight: bold;
+  color: #333333;
+}
+
+/* Error State */
+.errorCard {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px) saturate(150%);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  box-shadow: var(--glass-shadow);
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  color: #dc2626;
+  font-size: var(--font-size-base);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    gap: 1.5rem;
+  }
+
+  .title {
+    font-size: var(--font-size-4xl);
+  }
+
+  .booksGrid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .emptyState {
+    padding: 2.5rem 1.5rem;
+    border-radius: 1.25rem;
+  }
+
+  .statsCard {
+    padding: 1.5rem;
+    border-radius: 1.25rem;
+  }
+
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .statItem {
+    padding: 1rem;
+    border-radius: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .subtitle {
+    font-size: var(--font-size-sm);
+  }
+
+  .booksGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .emptyState {
+    padding: 2rem 1rem;
+    border-radius: 1rem;
+  }
+
+  .emptyEmoji {
+    font-size: var(--font-size-4xl);
+  }
+
+  .emptyText {
+    font-size: var(--font-size-base);
+  }
+
+  .statsCard {
+    padding: 1rem;
+    border-radius: 1rem;
+  }
+
+  .statsTitle {
+    font-size: var(--font-size-2xl);
+  }
+
+  .statsGrid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .statValue {
+    font-size: var(--font-size-3xl);
+  }
+}

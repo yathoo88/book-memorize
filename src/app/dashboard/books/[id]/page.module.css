@@ -1,0 +1,119 @@
+/* Book Detail Page Styles */
+
+.reviewForm {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.formSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.formSectionLabel {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #888888;
+  margin-bottom: 0.25rem;
+}
+
+.formLabel {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333333;
+}
+
+.formInput,
+.formSelect,
+.formTextarea {
+  width: 100%;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 255, 255, 0.45);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 0.75rem;
+  color: #333333;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.formInput::placeholder,
+.formTextarea::placeholder {
+  color: rgba(100, 100, 100, 0.5);
+}
+
+.formInput:focus,
+.formSelect:focus,
+.formTextarea:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.75);
+  border-color: rgba(107, 141, 214, 0.5);
+  box-shadow: 0 0 0 4px rgba(107, 141, 214, 0.15);
+}
+
+.formTextarea {
+  resize: none;
+  font-family: inherit;
+}
+
+.formTextarea::placeholder {
+  color: rgba(100, 100, 100, 0.6);
+}
+
+.ratingContainer {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ratingButton {
+  font-size: 1.875rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+}
+
+.ratingButton.active {
+  color: #facc15;
+}
+
+.ratingButton.inactive {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* 읽기 기록 표시 섹션 */
+.recordSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.recordItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.recordLabel {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #666666;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.recordValue {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333333;
+}
